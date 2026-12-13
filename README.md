@@ -2,7 +2,7 @@
 
 # Muhammad Yaqoob
 
-Computer Science student at the **University of Engineering & Technology (UET) Peshawar**,
+Computer Science Aspirant,
 exploring emerging technologies through continuous learning.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaqoob-m)
@@ -15,7 +15,6 @@ exploring emerging technologies through continuous learning.
 
 ### 🧭 About Me
 
-- 🎓 B.S. Computer Science @ **UET Peshawar** 
 - 🔐 Passionate about **cybersecurity**, **web dev**, and **AI**
 - 🌱 Currently deepening my skills in networking and development
 - 🤝 Volunteer at **UET Computer Society** and **Khaisora Welfare Organization**
@@ -59,7 +58,7 @@ exploring emerging technologies through continuous learning.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammad-yaqoob.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaqoob-m)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaqoobmsd25014@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yaqoobmsd2514@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=yaqoobmsd2514&color=3b82f6&style=for-the-badge)
 
